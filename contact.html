@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Dwarka Blasters and Fabricators</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container navbar">
+        <a href="index.html" class="logo">
+            <img src="images/dbf-logo.png" alt="Dwarka Blasters and Fabricators">
+        </a>
+        <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+        <nav class="nav-menu">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+            <a href="contact.html" class="nav-button">Get a Quote ↗</a>
+        </nav>
+    </div>
+</header>
+
+<section class="page-banner">
+    <div class="container">
+        <span class="eyebrow">GET IN TOUCH</span>
+        <h1>Contact DBF</h1>
+        <p>Send your component details, coating specs, or fabrication enquiry for a quick quote.</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container contact-grid">
+        <div class="contact-info-box">
+            <h2>Factory Address</h2>
+            <div class="contact-item">
+                <h4>Location</h4>
+                <p>Plot No. 480, Near Triveni Turbine Limited,<br>
+                KIADB Road No. 24E, 2nd Stage,<br>
+                Sompura Industrial Area, Biragundanahalli,<br>
+                Nelamangala Taluk, Bangalore Rural,<br>
+                Karnataka – 562132</p>
+            </div>
+            <div class="contact-item">
+                <h4>Email</h4>
+                <p><a href="mailto:dwarkablastersandfabricators@gmail.com">dwarkablastersandfabricators@gmail.com</a></p>
+            </div>
+            <div class="contact-item">
+                <h4>Phone</h4>
+                <p><a href="tel:+919876543210">+91 98765 43210</a></p>
+            </div>
+        </div>
+
+        <form class="quote-form" id="quoteForm">
+            <h2>Request a Quote</h2>
+            <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" required placeholder="Enter your name">
+            </div>
+            <div class="form-group">
+                <label for="company">Company Name</label>
+                <input type="text" id="company" placeholder="Optional">
+            </div>
+            <div class="form-group">
+                <label for="phone">Phone / Email</label>
+                <input type="text" id="phone" required placeholder="How can we reach you?">
+            </div>
+            <div class="form-group">
+                <label for="service">Service Required</label>
+                <select id="service">
+                    <option>Grit Blasting / Shot Blasting</option>
+                    <option>Industrial Spray Painting</option>
+                    <option>Fabrication / Structural Fabrication</option>
+                    <option>Complete Package (Blast + Paint + Fabricate)</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="details">Project Details</label>
+                <textarea id="details" rows="4" placeholder="Share component size, material, or quantity..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-orange">Send Enquiry →</button>
+            <div class="form-status" id="formStatus"></div>
+        </form>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container footer-grid">
+        <div>
+            <img src="images/dbf-logo.png" alt="DBF Logo" class="footer-logo">
+            <p>Dwarka Blasters and Fabricators<br>Blast • Paint • Fabricate</p>
+        </div>
+        <div>
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <div>
+            <h3>Our Services</h3>
+            <a href="services.html">Grit / Shot Blasting</a>
+            <a href="services.html">Industrial Painting</a>
+            <a href="services.html">Fabrication</a>
+        </div>
+        <div>
+            <h3>Contact</h3>
+            <p>
+                Plot No. 480, Near Triveni Turbine Limited,<br>
+                KIADB Road No. 24E, 2nd Stage,<br>
+                Sompura Industrial Area, Biragundanahalli,<br>
+                Nelamangala Taluk, Bangalore Rural – 562132
+            </p>
+            <a href="tel:+919876543210">+91 98765 43210</a>
+            <a href="mailto:dwarkablastersandfabricators@gmail.com">dwarkablastersandfabricators@gmail.com</a>
+        </div>
+    </div>
+    <div class="copyright">© <span id="year"></span> Dwarka Blasters and Fabricators. All Rights Reserved.</div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
